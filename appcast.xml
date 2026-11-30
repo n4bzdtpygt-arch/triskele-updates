@@ -4,6 +4,27 @@
         <title>Triskele</title>
         <item>
             <title>0.9</title>
+            <pubDate>Mon, 30 Nov 2026 10:19:58 +0000</pubDate>
+            <sparkle:version>290</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><b>Listen for Cue Lines</b> (Show menu): Triskele listens, on this Mac, for the standby cue's cue line and shows GO COMING, then flashes GO at its last words. It never fires a cue.</li>
+<li><b>Follow spot (prototype)</b> (Window menu, with lighting on): a camera follows each performer as a character you name with a tap, and moving lights follow them in the 3D visualiser only, never on the rig. When two people cross, their lights hold and ask you to check.</li>
+<li><b>Plot import learns each venue</b>: patching lights checked against a plot remembers that venue's symbols and position names for its next plot, on this Mac only.</li>
+<li><b>Position names matched by Apple's on-device model</b> ("Box Boom Stage Left" is "SL Box Boom"), each answer checked before it's used.</li>
+<li>A light read off a plot with no channel or address is never marked sure.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The toolbar's output menu shows Audio Settings… again.</li>
+</ul>
+]]></description>
+            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build290-lighting-preview.zip" length="12829764" type="application/octet-stream" sparkle:edSignature="oJ917UVzrlh6j21JmDt1zviirHCj7sHGObUfGUFDf5hZyumgXAJnAZr+sbQSif/4WuKa9qDMcjWjypQXwob3DA=="/>
+        </item>
+        <item>
+            <title>0.9</title>
             <pubDate>Mon, 30 Nov 2026 08:35:07 +0000</pubDate>
             <sparkle:version>282</sparkle:version>
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
@@ -44,23 +65,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build264-lighting-preview.zip" length="12349655" type="application/octet-stream" sparkle:edSignature="Narb+ETiuZLPNYW+0vkAbUUpTiSjQoTPrHTaiNIJ2FgWAYjNEIhgB+U6WE5lqv1sbmcGpJdwNPLtffmOWdewCA=="/>
-        </item>
-        <item>
-            <title>0.9</title>
-            <pubDate>Tue, 24 Nov 2026 15:48:52 +0000</pubDate>
-            <sparkle:version>251</sparkle:version>
-            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Recording Light cues by number</h2>
-<ul>
-<li><b>record cue 5</b> (or <b>rec q 5</b>) now puts cue 5 in the cue list in number order, between cue 4 and cue 6, whatever the standby is. Point cues too: <b>record q 1.5</b> goes between 1 and 2. The command line says <b>Recorded cue 5</b>.</li>
-<li><b>Number first, as on ChamSys</b>: <b>5 rec</b> or <b>q 5 rec</b>, then Return, records cue 5. On the keys: <b>CUE 5 REC ENTER</b>, or <b>REC CUE 5 ENTER</b> (pressing REC first now works).</li>
-<li>A number a sound or video cue already has is refused, with a free number suggested; a Light cue with that number still asks merge, replace or remove.</li>
-<li>With nothing set, <b>record 5</b> makes an empty cue 5 to fill in later. <b>q 5</b> on its own records nothing and says what does.</li>
-<li>When the cue list can't take a recording (for example a locked show), the lighting window now says why.</li>
-</ul>
-]]></description>
-            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build251-lighting-preview.zip" length="11875015" type="application/octet-stream" sparkle:edSignature="gTB8i3qHQl79x0iRfF5jh4yi9OpIJey5HzxB8lBpDgnRh2MWudgo/E9RZAZEGqg7OjJ70GMylNoVmrAIch5sBQ=="/>
         </item>
     </channel>
 </rss>
