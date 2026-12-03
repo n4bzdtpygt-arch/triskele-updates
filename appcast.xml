@@ -4,6 +4,14 @@
         <title>Triskele</title>
         <item>
             <title>0.9</title>
+            <pubDate>Thu, 03 Dec 2026 17:09:24 +0000</pubDate>
+            <sparkle:version>352</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build352.zip" length="13426155" type="application/octet-stream" sparkle:edSignature="5T+BonNxR36FG5gYBwxyGUFv2VdfKGunOXhVNCYo8So10vImYpjOg9tsUTPinl0F0ay8zYpEzlhZjxc1T5iHDA=="/>
+        </item>
+        <item>
+            <title>0.9</title>
             <pubDate>Tue, 01 Dec 2026 08:24:51 +0000</pubDate>
             <sparkle:version>297</sparkle:version>
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
@@ -30,28 +38,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build290-lighting-preview.zip" length="12829764" type="application/octet-stream" sparkle:edSignature="oJ917UVzrlh6j21JmDt1zviirHCj7sHGObUfGUFDf5hZyumgXAJnAZr+sbQSif/4WuKa9qDMcjWjypQXwob3DA=="/>
-        </item>
-        <item>
-            <title>0.9</title>
-            <pubDate>Mon, 30 Nov 2026 08:35:07 +0000</pubDate>
-            <sparkle:version>282</sparkle:version>
-            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><b>Dialogue Clean-up</b> (sound cue → Effects → Add Effect; Apple silicon): keeps the voice and takes away hiss, room tone, hum, music and noise, on the Neural Engine. It's rendered when you freeze the cue, never played live. Before and After play on the headphones.</li>
-<li><b>Hum Removal</b>: takes out 50 or 60 Hz mains hum and its harmonics. Light enough to play live.</li>
-<li><b>Remove the background</b> on camera cues (Picture tab → Background; Apple silicon): the person is cut out of the camera's picture, with no green screen, to lay over video. Edge softness, keep the last outline, and how long each frame takes. If it can't keep up it shows the whole picture and says so.</li>
-<li><b>Plot reading</b>: a light's type is sure only when its symbol is the key's own symbol. PDF layers are read. A light breaking the rig's rules (overlapping addresses, a unit number out of order along its pipe) is marked to check, with the reason on hover. Light symbols with no number read are listed, and placed from the paperwork when their neighbours leave just one light they can be.</li>
-<li>The test show has a noisy voice-over to clean up, a camera with its background removed, a slides deck, and the rig's plot and hookup to try Import Rig with.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>The show window uses about a third of the processor it did while cues play.</li>
-<li>Names along the top of the lighting window are no longer cut short.</li>
-</ul>
-]]></description>
-            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build282-lighting-preview.zip" length="12593759" type="application/octet-stream" sparkle:edSignature="JX5+ORfHIoXB1PeEaxXmvPXYv4RrCCrEhMpJ+3TTw+hyoXFGy23rrqWEjZesZLW6PDD+DNKgxHrYRyNMWlo/Cw=="/>
         </item>
     </channel>
 </rss>
