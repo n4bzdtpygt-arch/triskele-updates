@@ -4,6 +4,14 @@
         <title>Triskele</title>
         <item>
             <title>0.9</title>
+            <pubDate>Sat, 05 Dec 2026 12:07:49 +0000</pubDate>
+            <sparkle:version>368</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build368-lighting-preview.zip" length="14204596" type="application/octet-stream" sparkle:edSignature="avn6JhR7Ck5WxMrWr9wnjct4b5TMJvbXsu+hrnFeEpfo0t+5seX9Gcw8zX+TWy2fFTNwwBNTLOsFm+NiS5yVCQ=="/>
+        </item>
+        <item>
+            <title>0.9</title>
             <pubDate>Thu, 03 Dec 2026 17:09:24 +0000</pubDate>
             <sparkle:version>352</sparkle:version>
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
@@ -17,27 +25,6 @@
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build297-lighting-preview.zip" length="12955870" type="application/octet-stream" sparkle:edSignature="X5Us5zj/D43UFRsSg171kS0WQqnnF5Z01kdjuqieCzpY1MqxAlyVVEprRg6m3IaaFBRIqwR+pcT+r2UXUebVAA=="/>
-        </item>
-        <item>
-            <title>0.9</title>
-            <pubDate>Mon, 30 Nov 2026 10:19:58 +0000</pubDate>
-            <sparkle:version>290</sparkle:version>
-            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><b>Listen for Cue Lines</b> (Show menu): Triskele listens, on this Mac, for the standby cue's cue line and shows GO COMING, then flashes GO at its last words. It never fires a cue.</li>
-<li><b>Follow spot (prototype)</b> (Window menu, with lighting on): a camera follows each performer as a character you name with a tap, and moving lights follow them in the 3D visualiser only, never on the rig. When two people cross, their lights hold and ask you to check.</li>
-<li><b>Plot import learns each venue</b>: patching lights checked against a plot remembers that venue's symbols and position names for its next plot, on this Mac only.</li>
-<li><b>Position names matched by Apple's on-device model</b> ("Box Boom Stage Left" is "SL Box Boom"), each answer checked before it's used.</li>
-<li>A light read off a plot with no channel or address is never marked sure.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>The toolbar's output menu shows Audio Settings… again.</li>
-</ul>
-]]></description>
-            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build290-lighting-preview.zip" length="12829764" type="application/octet-stream" sparkle:edSignature="oJ917UVzrlh6j21JmDt1zviirHCj7sHGObUfGUFDf5hZyumgXAJnAZr+sbQSif/4WuKa9qDMcjWjypQXwob3DA=="/>
         </item>
     </channel>
 </rss>
