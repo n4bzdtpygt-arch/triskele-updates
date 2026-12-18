@@ -4,6 +4,14 @@
         <title>Triskele</title>
         <item>
             <title>0.9</title>
+            <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
+            <sparkle:version>513</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build513-lighting-preview.zip" length="19240226" type="application/octet-stream" sparkle:edSignature="PvaGEFZ3kv3dB5cmA/PA3pydEyeDCEQEqYU7AMfla4SIHnRyNca9uXmSVnKdt6RxKS9XSiyhpyKQXgiJpRmdDg=="/>
+        </item>
+        <item>
+            <title>0.9</title>
             <pubDate>Sun, 13 Dec 2026 19:17:19 +0000</pubDate>
             <sparkle:version>472</sparkle:version>
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build431-lighting-preview.zip" length="17164525" type="application/octet-stream" sparkle:edSignature="kwu3JWYxaPf345hb3j5utFBBFRbD72ZKVQSXLiylOE9qEYLlt7Xsc8YTUYiJwAEE+wbJJLRqQDWlibQ58Ih9AQ=="/>
-        </item>
-        <item>
-            <title>0.9</title>
-            <pubDate>Mon, 07 Dec 2026 06:43:33 +0000</pubDate>
-            <sparkle:version>426</sparkle:version>
-            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://n4bzdtpygt-arch.github.io/triskele-updates/Triskele-0.9-build426-lighting-preview.zip" length="17144802" type="application/octet-stream" sparkle:edSignature="96gLiMhWA6/9xbaeI+r8aIShK6luCVf+aqwHk7M7lkaYbiG5J3ja8AJpvXwRm+/SE3rYAhDC6VQR3unslAKUDA=="/>
         </item>
     </channel>
 </rss>
